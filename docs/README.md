@@ -2,13 +2,12 @@
 
 ## v0.5.5 | The Golden Two
 
-The first official public alpha is available.
+**Coming Soon.** Public VPK distribution is paused. The documentation below remains available as a development preview.
 
-- [Download VPK](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VitaSP_v0.5.5.vpk)
 - [Download the matching 32-page PDF instruction booklet](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VITA_SP_v0.5.5_Instruction_Booklet.pdf)
 - [Release notes and SHA-256 checksums](https://github.com/Perico-Corleone1999/VITA-SP/releases/tag/v0.5.5-alpha)
 
-## Installation
+## Installation (existing approved testers)
 
 A homebrew-enabled PlayStation Vita and VitaShell are required. Back up `ux0:/data/VitaSP/`, especially Projects and Samples. Transfer the VPK through VitaShell and install it. For upgrades, install over the existing app (title ID VSP000001); do not uninstall first. Launch and confirm v0.5.5.
 
@@ -20,4 +19,4 @@ Physical hardware testing of this build is pending. Test installation, playback,
 
 ## Releases
 
-See [GitHub Releases](https://github.com/Perico-Corleone1999/VITA-SP/releases) for approved public builds and matching manuals.
+See [GitHub Releases](https://github.com/Perico-Corleone1999/VITA-SP/releases) for release history and manuals. Public VPK downloads will return after an official launch announcement.
