@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f3f0">
+<meta name="description" content="VITA SP is an independent digital sampling system in development for the PlayStation Vita. Sample, chop, sequence and resample.">
+<title>VITA SP 2027 | Digital Sampling System</title>
+<style>
+:root{--red:#c6193c;--black:#16191c;--muted:#62666c;--paper:#f6f5f2;--line:#d9d8d4;--white:#fff;--max:1190px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--black);font:16px/1.6 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+img{display:block;width:100%;height:auto}
+.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+header{background:#f9f8f6;border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:23px;letter-spacing:-.045em;white-space:nowrap}
+.mark{width:24px;height:12px;background:var(--red);transform:skew(-18deg);display:inline-block}
+nav{display:flex;align-items:center;gap:28px;font-weight:700;font-size:13px}
+nav a:hover,.footer-links a:hover{color:var(--red)}
+.nav-repo{border:1px solid #b9b9b6;padding:9px 14px}
+.hero{padding:28px 0 0}
+.hero-art{border:1px solid #c1c3c6;overflow:hidden;box-shadow:0 14px 36px #11151b15}
+.hero-mobile{display:none}
+.hero-under{display:flex;justify-content:space-between;gap:32px;align-items:center;padding:28px 0 34px;border-bottom:1px solid var(--line)}
+.hero-under p{max-width:650px;font-size:18px;margin:0;color:#3d4248}
+.ctas{display:flex;gap:10px;flex-shrink:0;flex-wrap:wrap}
+.button{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:13px 20px;line-height:1.25;min-height:47px;border:1px solid var(--black);font-size:14px;font-weight:800;transition:background .15s,color .15s}
+.button.primary{background:var(--red);color:white;border-color:var(--red)}
+.button.primary:hover{background:#a4112c}
+.button.secondary:hover{background:var(--black);color:white}
+.status{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:24px;padding:15px 0;color:var(--muted);font-size:12px}
+.status strong{color:var(--black);font-size:12px;letter-spacing:.1em}
+.status-dot{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block;margin-right:8px}
+section{scroll-margin-top:24px}
+.section{padding:68px 0}
+.section-head{display:flex;gap:48px;justify-content:space-between;align-items:flex-end;margin-bottom:30px}
+.kicker{font-size:11px;font-weight:900;color:var(--red);letter-spacing:.16em;text-transform:uppercase;margin:0 0 9px}
+h1,h2,h3,p{margin-top:0}
+h2{font-size:clamp(33px,4.5vw,58px);letter-spacing:-.055em;line-height:1.04;margin:0;font-weight:900}
+.section-head>p{max-width:430px;color:var(--muted);margin:0;font-size:15px}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 28px}
+.feature{background:white;border:1px solid var(--line);overflow:hidden}
+.screen-link{display:block;background:#14191f;padding:12px;border-bottom:1px solid #343c44;position:relative}
+.screen-link img{aspect-ratio:960/544;object-fit:contain}
+.screen-link:hover img{filter:brightness(1.06)}
+.feature-body{padding:22px 25px 25px}
+.feature-body h3{font-size:23px;letter-spacing:-.035em;margin:0 0 6px;font-weight:850;line-height:1.2}
+.feature-body p{margin:0;color:#53575d;font-size:15px}
+.screen-type{display:inline-block;color:var(--red);font-size:10px;font-weight:900;letter-spacing:.14em;margin-bottom:7px;text-transform:uppercase}
+.note{font-size:12px;color:var(--muted);margin:0 0 20px}
+.audio{background:#171b21;color:#f5f5f4;padding:64px 0 70px}
+.audio .kicker{color:#ff6a83}
+.audio .section-head>p,.audio .note{color:#c0c4ca}
+.audio-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.audio .feature{background:#21262e;border-color:#424952}
+.audio .feature-body p{color:#bfc5cd}
+.audio .screen-type{color:#f99daf}
+.release{padding:72px 0}
+.release-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:start}
+.release h2{margin:0 0 18px}
+.release p{color:#555b61}
+.release-panel{border-top:4px solid var(--red);border-right:1px solid var(--line);border-left:1px solid var(--line);border-bottom:1px solid var(--line);background:white;padding:27px}
+.release-panel h3{letter-spacing:-.035em;font-size:25px;margin:0 0 12px}
+.release-panel ul{padding-left:18px;margin:0 0 22px;color:#51565e;font-size:14px}
+.release-panel .button{width:100%}
+.links{display:grid;gap:12px;margin-top:24px}
+.link-row{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:13px;font-weight:800;font-size:15px}
+.link-row:hover{color:var(--red)}
+footer{border-top:1px solid var(--line);padding:30px 0 42px;font-size:12px;color:#666b70}
+.footer-inner{display:flex;justify-content:space-between;align-items:start;gap:20px}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap}
+footer p{margin:6px 0 0;max-width:550px}
+@media(max-width:920px){.wrap{width:calc(100% - 40px)}.nav{height:66px}.hero-under{align-items:flex-start;flex-direction:column;gap:15px}.section-head{align-items:flex-start;flex-direction:column;gap:12px}.release-grid{gap:24px}.feature-grid{gap:18px}.section{padding:48px 0}}
+@media(max-width:640px){.wrap{width:calc(100% - 30px)}.nav{height:64px;gap:14px}.brand{font-size:20px}.mark{width:17px;height:10px}nav{gap:15px;font-size:12px}nav .nav-hide{display:none}.nav-repo{padding:7px 9px}.hero{padding-top:15px}.hero-art{display:none}.hero-mobile{display:block;background:linear-gradient(125deg,#e3e4e6,#f9f9f9 45%,#c4c6c9);border:1px solid #c1c3c6;padding:22px 18px 15px;overflow:hidden}.hero-mobile .kicker{color:#151719;display:flex;align-items:center;gap:9px;margin-bottom:17px}.hero-mobile h1{font-weight:950;font-size:clamp(37px,11vw,65px);line-height:.99;letter-spacing:-.07em;margin:0 0 8px;white-space:nowrap}.hero-mobile .sub{font-size:10px;font-weight:800;letter-spacing:.16em;margin:0 0 16px}.hero-mobile img{margin:0 -5%;width:110%;mix-blend-mode:multiply}.hero-mobile .tag{font-size:24px;font-weight:900;letter-spacing:-.05em;margin:12px 0 1px;line-height:1.1}.hero-mobile .by{font-size:10px;letter-spacing:.13em;font-weight:700;margin:8px 0}.hero-under{padding:19px 0 22px}.hero-under p{font-size:16px}.ctas{width:100%}.button{flex:1;padding:12px 13px}.status{align-items:flex-start;font-size:11px;display:grid;gap:5px}.feature-grid,.audio-grid,.release-grid{grid-template-columns:1fr}.section{padding:43px 0}.section-head{margin-bottom:20px}.feature-body{padding:17px 19px 21px}.feature-body h3{font-size:22px}.screen-link{padding:7px}.audio{padding:45px 0}.release{padding:43px 0}.footer-inner{display:block}.footer-links{margin-top:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a href="#" class="brand" aria-label="VITA SP home"><span class="mark" aria-hidden="true"></span>VITA SP</a><nav aria-label="Main navigation"><a href="#workflow">Workflow</a><a class="nav-hide" href="#sound">Sound</a><a href="#release">Updates</a><a class="nav-repo" href="https://github.com/Perico-Corleone1999/VITA-SP">GitHub ↗</a></nav></div></header>
+<main>
+<div class="wrap hero">
+<div class="hero-art"><img src="hero.jpg" alt="VITA SP 2027 Digital Sampling System. Make more with less. Blue PlayStation Vita promotional artwork with the documented sample screen. By Perico Corleone." width="1672" height="730"></div>
+<div class="hero-mobile"><p class="kicker"><span class="mark" aria-hidden="true"></span>In development</p><h1>VITA SP 2027</h1><p class="sub">DIGITAL SAMPLING SYSTEM</p><img src="console.jpg" alt="Blue PlayStation Vita promotional artwork with the documented sample screen." width="900" height="495"><p class="tag">MAKE MORE WITH LESS.</p><p class="by">BY PERICO CORLEONE</p></div>
+<div class="hero-under"><p>A digital sampling and beatmaking system for PlayStation Vita. Built around the idea that making music shouldn't require a studio full of equipment.</p><div class="ctas"><a class="button primary" href="#workflow">Explore the workflow</a><a class="button secondary" href="#release">Release status</a></div></div>
+<div class="status"><strong><span class="status-dot"></span>IN DEVELOPMENT · CLOSED ALPHA</strong><span>Latest documented build: v0.5.5 · Public download not yet approved</span></div>
+</div>
+<section class="section wrap" id="workflow">
+<div class="section-head"><div><p class="kicker">The workflow</p><h2>Make a beat.<br>Make it yours.</h2></div><p>From the first sample to the next flip. A compact, hands-on workflow designed for the Vita's physical controls and touchscreen.</p></div>
+<p class="note">Interface previews are taken directly from the project instruction booklet and host UI renders. These are not photographs of the software running on a Vita. Select any screenshot to view it at full size.</p>
+<div class="feature-grid">
+<article class="feature"><a class="screen-link" href="sample.png"><img src="sample.png" alt="Sample screen with four banks, 16 visible pads, waveform and level meter." width="530" height="300"></a><div class="feature-body"><span class="screen-type">Sample</span><h3>64 pads. Four banks.</h3><p>Load your own sounds, trigger samples from the pads and control playback and level. Keep samples, drums, bass and effects organized your way.</p></div></article>
+<article class="feature"><a class="screen-link" href="trim.png"><img src="trim.png" alt="Trim screen showing sample waveform, start and end markers, pitch, fine tuning and gain controls." width="530" height="300"></a><div class="feature-body"><span class="screen-type">Edit / Trim</span><h3>Cut precisely.</h3><p>Adjust start and end markers, zoom into the waveform, tune pitch and gain, normalize, reverse, loop and crop.</p></div></article>
+<article class="feature"><a class="screen-link" href="slice.png"><img src="slice.png" alt="Documented v0.5.4 slice screen with eight colored sample slices and bank assignment controls." width="530" height="300"></a><div class="feature-body"><span class="screen-type">Slice</span><h3>Make the sample your own.</h3><p>Place chops by hand or use preset division and auto chop options. Audition slices and assign chops directly to a pad bank.</p></div></article>
+<article class="feature"><a class="screen-link" href="grid.png"><img src="grid.png" alt="Grid sequencer with note events, timing correction, swing and velocity lanes." width="530" height="300"></a><div class="feature-body"><span class="screen-type">Grid</span><h3>Find your pocket.</h3><p>Record, overdub and edit patterns in the sequencer. Set tempo, timing correction and swing, with four bank-linked tracks.</p></div></article>
+<article class="feature"><a class="screen-link" href="mixer.png"><img src="mixer.png" alt="Mixer with four stereo bank channels, master channel, meters, mute and solo." width="960" height="544" loading="lazy"></a><div class="feature-body"><span class="screen-type">Mixer</span><h3>Balance the whole beat.</h3><p>Shape bank levels, mute or solo channels, view meters and manage the master level.</p></div></article>
+<article class="feature"><a class="screen-link" href="resample.png"><img src="resample.png" alt="Internal resampling screen with free, sync, fixed and bar-length recording options." width="530" height="300" loading="lazy"></a><div class="feature-body"><span class="screen-type">Resample</span><h3>Flip your flip.</h3><p>Record the internal mix onto an empty pad and make a new sample out of your performance. Choose between free and timed recording options.</p></div></article>
+</div>
+</section>
+<section class="audio" id="sound"><div class="wrap">
+<div class="section-head"><div><p class="kicker">Sound shaping · v0.5.5 candidate</p><h2>Color and control.</h2></div><p>Independent stereo insert effects on the four bank buses and master. Both processors start bypassed, leaving your choices in your hands.</p></div>
+<p class="note">Documented host preview; physical hardware performance is still being evaluated.</p>
+<div class="audio-grid">
+<article class="feature"><a class="screen-link" href="drive.png"><img src="drive.png" alt="LX-950Q bus saturation screen with drive, bandwidth and output knobs." width="960" height="544" loading="lazy"></a><div class="feature-body"><span class="screen-type">LX-950Q</span><h3>Saturation &amp; bandwidth.</h3><p>Control drive, bandwidth and output level on your selected bus.</p></div></article>
+<article class="feature"><a class="screen-link" href="eq.png"><img src="eq.png" alt="GLS EQ 12 bus equalizer screen with low, mid and high bands and filtering." width="960" height="544" loading="lazy"></a><div class="feature-body"><span class="screen-type">GLS EQ 12</span><h3>Shape the mix.</h3><p>Three-band EQ, separate high-pass and low-pass filters, and a choice of placement before or after drive.</p></div></article>
+</div></div></section>
+<section class="release wrap" id="release">
+<div class="release-grid"><div><p class="kicker">Development &amp; community</p><h2>Independent.<br>In development.</h2><p>VITA SP is a project by Perico Corleone, designed to make the Vita a practical portable beatmaking instrument. The goal is creative freedom and a reliable core workflow, not just an imitation of another sampler.</p><div class="links"><a class="link-row" href="https://github.com/Perico-Corleone1999/VITA-SP/blob/main/CHANGELOG.md">Development changelog <span aria-hidden="true">↗</span></a><a class="link-row" href="https://github.com/Perico-Corleone1999/VITA-SP/tree/main/docs">Documentation &amp; manuals <span aria-hidden="true">↗</span></a><a class="link-row" href="https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose">Submit tester feedback <span aria-hidden="true">↗</span></a></div></div><aside class="release-panel"><p class="kicker">Release status</p><h3>Closed alpha</h3><ul><li>Latest documented development candidate: v0.5.5.</li><li>Host testing and native compilation are documented; physical Vita testing is pending for this candidate.</li><li>Public VPK downloads and version-matched manuals will be available only when approved.</li></ul><a class="button primary" href="https://github.com/Perico-Corleone1999/VITA-SP/releases">View official releases</a><p class="note" style="margin:12px 0 0">Follow the repository for updates. Do not post private files or personal information in public issues.</p></aside></div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><div><div class="brand"><span class="mark" aria-hidden="true"></span>VITA SP</div><p>By Perico Corleone. An independent project, not affiliated with or endorsed by Sony Interactive Entertainment. Promotional console artwork incorporates a documented UI preview.</p></div><div class="footer-links"><a href="https://github.com/Perico-Corleone1999/VITA-SP">Repository</a><a href="https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose">Feedback</a><a href="#release">Release status</a></div></div></footer>
+</body>
+</html>
