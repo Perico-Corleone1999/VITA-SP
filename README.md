@@ -1,38 +1,53 @@
-![VITA SP | Portable Sampling System](assets/vita-sp-banner.svg)
+![VITA SP 2027 | Digital Sampling System | Make More With Less](docs/hero.jpg)
 
-# VITA SP
+# Make more with less.
 
-VITA SP is a standalone sampling and beatmaking system for PlayStation Vita, created by Perico Corleone. Built for producers who want a tactile, portable instrument for making beats with the hardware they already own.
+**VITA SP** is an independent digital sampling and beatmaking system in development for PlayStation Vita, created by Perico Corleone. Make music with the hardware you already own.
 
-**Development status:** Alpha | **Platform:** PS Vita homebrew | **Public downloads:** Pending approval
+**[Official website](https://perico-corleone1999.github.io/VITA-SP/)** · [Releases](https://github.com/Perico-Corleone1999/VITA-SP/releases) · [Documentation](docs/README.md) · [Development changelog](CHANGELOG.md) · [Tester feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
 
-[Releases](https://github.com/Perico-Corleone1999/VITA-SP/releases) · [Documentation](docs/README.md) · [Changelog](CHANGELOG.md) · [Feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
+> **Closed alpha.** Latest documented development candidate: v0.5.5. Public VPK downloads are pending approval. Physical Vita testing for this candidate is still pending.
 
-## Make beats on your Vita
+## The workflow
 
-The documented alpha workflow includes sample pads and banks, waveform editing and trimming, normalization, grid-based sequencing, internal resampling, mixing, project saving and WAV export, plus creative sound shaping with DRIVE, bandwidth control and EQ. Features vary by build and real-hardware validation is ongoing.
+The interface images below are actual documented UI previews from the instruction booklet and host renders, not hardware photographs. The Slice screen is from v0.5.4 documentation; the other screens are v0.5.5.
 
-## Installation
+| Sample | Edit / Trim |
+|:---|:---|
+| ![Sample screen](docs/sample.png) | ![Trim screen](docs/trim.png) |
+| Four banks, 64 pads, waveform preview and playback controls. | Set start and end markers, zoom, normalize, tune pitch and crop. |
+| **Slice** | **Grid** |
+| ![Slice screen](docs/slice.png) | ![Grid screen](docs/grid.png) |
+| Chop by hand or use preset divisions and auto chop. | Record and overdub patterns with tempo, timing correction, swing and velocity editing. |
+| **Mixer** | **Resample** |
+| ![Mixer screen](docs/mixer.png) | ![Resample screen](docs/resample.png) |
+| Four bank channels and master, meters, mute and solo. | Capture your internal mix onto an empty pad and flip it again. |
 
-1. Obtain an approved VPK from the maintainer or the Releases page when available. A homebrew-enabled Vita and VitaShell are required.
-2. Back up `ux0:/data/VitaSP/`, especially Projects and Samples.
-3. Transfer the VPK to your Vita using VitaShell and install it. Follow the version-specific upgrade instructions; do not uninstall an existing app first when updating.
-4. Launch VITA SP and confirm the installed version. Consult the version-specific manual, including its native LiveArea manual where supplied.
+## Sound shaping
 
-Keep separate backups of projects when upgrading between versions.
+The v0.5.5 development candidate documents independent stereo inserts for four bank buses and master. Both processors start bypassed.
 
-## Alpha testing and feedback
+| LX-950Q | GLS EQ 12 |
+|:---|:---|
+| ![Drive controls](docs/drive.png) | ![EQ controls](docs/eq.png) |
+| Drive, bandwidth and output controls. | Three-band EQ, high-pass and low-pass filtering, pre/post drive placement. |
 
-If you already have a closed-alpha build, use the version supplied to you. Test installation, sample playback, editing, sequencing, save/load, export, audio performance, controls and suspend/resume using backed-up projects. Report the app version, Vita model, reproduction steps, expected result, actual result and relevant settings. For feature ideas, explain the beatmaking problem first.
+## Installation & documentation
 
-GitHub issues are public. Do not post personal details, private projects, unpublished builds or audio you do not have permission to share. Please do not redistribute closed-alpha packages.
+A homebrew-enabled PlayStation Vita and VitaShell are required. Obtain an approved VPK from the maintainer or the official Releases page when available. Back up your Vita SP data, including projects and samples, before upgrading. Follow the version-specific upgrade instructions and keep separate backups of earlier-version projects.
 
-## Releases and documentation
+Visit the [documentation hub](docs/README.md) for installation and testing guidance. Approved public downloads will include matching manuals and release notes.
 
-No public VPK release has been approved for publication yet. Approved downloads and version-specific documentation will be made available here. Alpha builds may contain bugs; host tests and native compilation do not establish physical-device performance.
+## Alpha testing & feedback
+
+Already have a closed-alpha build? Use the version supplied to you and report issues with your app version, Vita model, reproduction steps, expected and actual results, and relevant settings.
+
+- [Report a bug](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
+- [Share tester feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
+- [Suggest an improvement](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
+
+GitHub issues are public. Do not post personal information, private projects or unpublished builds. Please do not redistribute closed-alpha packages.
 
 ## About
 
-This is the official public documentation, distribution and feedback hub. Development source code and internal technical reviews are not included. No open-source license is granted here.
-
-VITA SP is an independent homebrew project, not affiliated with or endorsed by Sony Interactive Entertainment.
+VITA SP is made by Perico Corleone. This is the official public documentation, distribution and feedback hub. Development source code and independent internal audits remain private. No open-source license is granted here. VITA SP is not affiliated with or endorsed by Sony Interactive Entertainment. Promotional console artwork incorporates the documented sample UI.
