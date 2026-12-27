@@ -1,14 +1,12 @@
+![VITA SP | Portable Sampling System](assets/vita-sp-banner.svg)
+
 # VITA SP
-
-**PORTABLE SAMPLING SYSTEM**
-
-*Sample. Sequence. Create.*
 
 VITA SP is a standalone sampling and beatmaking system for PlayStation Vita, created by Perico Corleone. Built for producers who want a tactile, portable instrument for making beats with the hardware they already own.
 
 **Development status:** Alpha | **Platform:** PS Vita homebrew | **Public downloads:** Pending approval
 
-[Releases](https://github.com/Perico-Corleone1999/VITA-SP/releases) · [Feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues)
+[Releases](https://github.com/Perico-Corleone1999/VITA-SP/releases) · [Documentation](docs/README.md) · [Changelog](CHANGELOG.md) · [Feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
 
 ## Make beats on your Vita
 
