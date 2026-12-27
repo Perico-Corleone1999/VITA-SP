@@ -6,7 +6,9 @@
 
 **[Official website](https://perico-corleone1999.github.io/VITA-SP/)** · [Releases](https://github.com/Perico-Corleone1999/VITA-SP/releases) · [Documentation](docs/README.md) · [Development changelog](CHANGELOG.md) · [Tester feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
 
-> **Closed alpha.** Latest documented development candidate: v0.5.5. Public VPK downloads are pending approval. Physical Vita testing for this candidate is still pending.
+> **Public alpha available: v0.5.5 | The Golden Two.** Physical Vita testing for this build is still pending. Back up projects before installing.
+
+**[Download VPK (2.71 MB)](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VitaSP_v0.5.5.vpk)** · **[Download instruction booklet (PDF)](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VITA_SP_v0.5.5_Instruction_Booklet.pdf)** · [Release notes and checksums](https://github.com/Perico-Corleone1999/VITA-SP/releases/tag/v0.5.5-alpha)
 
 ## The workflow
 
@@ -25,7 +27,7 @@ The interface images below are actual documented UI previews from the instructio
 
 ## Sound shaping
 
-The v0.5.5 development candidate documents independent stereo inserts for four bank buses and master. Both processors start bypassed.
+The v0.5.5 public alpha includes independent stereo inserts for four bank buses and master. Both processors start bypassed.
 
 | LX-950Q | GLS EQ 12 |
 |:---|:---|
@@ -34,20 +36,21 @@ The v0.5.5 development candidate documents independent stereo inserts for four b
 
 ## Installation & documentation
 
-A homebrew-enabled PlayStation Vita and VitaShell are required. Obtain an approved VPK from the maintainer or the official Releases page when available. Back up your Vita SP data, including projects and samples, before upgrading. Follow the version-specific upgrade instructions and keep separate backups of earlier-version projects.
+A homebrew-enabled PlayStation Vita and VitaShell are required. [Download the official VPK](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VitaSP_v0.5.5.vpk) and install using VitaShell. Back up your Vita SP data, including projects and samples, before upgrading. Follow the version-specific upgrade instructions and keep separate backups of earlier-version projects.
 
-Visit the [documentation hub](docs/README.md) for installation and testing guidance. Approved public downloads will include matching manuals and release notes.
+Visit the [documentation hub](docs/README.md) for installation and testing guidance. The [32-page instruction booklet](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VITA_SP_v0.5.5_Instruction_Booklet.pdf) and [release notes](https://github.com/Perico-Corleone1999/VITA-SP/releases/tag/v0.5.5-alpha) are available now.
 
 ## Alpha testing & feedback
 
-Already have a closed-alpha build? Use the version supplied to you and report issues with your app version, Vita model, reproduction steps, expected and actual results, and relevant settings.
+Testing the public alpha? Report issues with your app version, Vita model, reproduction steps, expected and actual results, and relevant settings.
 
 - [Report a bug](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
 - [Share tester feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
 - [Suggest an improvement](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
 
-GitHub issues are public. Do not post personal information, private projects or unpublished builds. Please do not redistribute closed-alpha packages.
+GitHub issues are public. Do not post personal information, private projects or unpublished builds. Please link to the official release rather than redistributing unapproved builds.
 
 ## About
 
 VITA SP is made by Perico Corleone. This is the official public documentation, distribution and feedback hub. Development source code and independent internal audits remain private. No open-source license is granted here. VITA SP is not affiliated with or endorsed by Sony Interactive Entertainment. Promotional console artwork incorporates the documented sample UI.
+
