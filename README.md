@@ -6,9 +6,9 @@
 
 **[Official website](https://perico-corleone1999.github.io/VITA-SP/)** · [Releases](https://github.com/Perico-Corleone1999/VITA-SP/releases) · [Documentation](docs/README.md) · [Development changelog](CHANGELOG.md) · [Tester feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
 
-> **Public alpha available: v0.5.5 | The Golden Two.** Physical Vita testing for this build is still pending. Back up projects before installing.
+> **Coming Soon: VITA SP 2027.** The public VPK download is temporarily unavailable while development and previews continue. Follow the official website for launch updates.
 
-**[Download VPK (2.71 MB)](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VitaSP_v0.5.5.vpk)** · **[Download instruction booklet (PDF)](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VITA_SP_v0.5.5_Instruction_Booklet.pdf)** · [Release notes and checksums](https://github.com/Perico-Corleone1999/VITA-SP/releases/tag/v0.5.5-alpha)
+**[Download instruction booklet (PDF)](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VITA_SP_v0.5.5_Instruction_Booklet.pdf)** · [Release notes and checksums](https://github.com/Perico-Corleone1999/VITA-SP/releases/tag/v0.5.5-alpha)
 
 ## The workflow
 
@@ -27,7 +27,7 @@ The interface images below are actual documented UI previews from the instructio
 
 ## Sound shaping
 
-The v0.5.5 public alpha includes independent stereo inserts for four bank buses and master. Both processors start bypassed.
+The v0.5.5 development preview includes independent stereo inserts for four bank buses and master. Both processors start bypassed.
 
 | LX-950Q | GLS EQ 12 |
 |:---|:---|
@@ -36,13 +36,13 @@ The v0.5.5 public alpha includes independent stereo inserts for four bank buses 
 
 ## Installation & documentation
 
-A homebrew-enabled PlayStation Vita and VitaShell are required. [Download the official VPK](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VitaSP_v0.5.5.vpk) and install using VitaShell. Back up your Vita SP data, including projects and samples, before upgrading. Follow the version-specific upgrade instructions and keep separate backups of earlier-version projects.
+A homebrew-enabled PlayStation Vita and VitaShell are required. Public installation downloads are paused. Existing approved testers can use VitaShell to install their previously provided build. Back up your Vita SP data, including projects and samples, before upgrading. Follow the version-specific upgrade instructions and keep separate backups of earlier-version projects.
 
 Visit the [documentation hub](docs/README.md) for installation and testing guidance. The [32-page instruction booklet](https://github.com/Perico-Corleone1999/VITA-SP/releases/download/v0.5.5-alpha/VITA_SP_v0.5.5_Instruction_Booklet.pdf) and [release notes](https://github.com/Perico-Corleone1999/VITA-SP/releases/tag/v0.5.5-alpha) are available now.
 
 ## Alpha testing & feedback
 
-Testing the public alpha? Report issues with your app version, Vita model, reproduction steps, expected and actual results, and relevant settings.
+Already testing an approved alpha build? Report issues with your app version, Vita model, reproduction steps, expected and actual results, and relevant settings.
 
 - [Report a bug](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
 - [Share tester feedback](https://github.com/Perico-Corleone1999/VITA-SP/issues/new/choose)
