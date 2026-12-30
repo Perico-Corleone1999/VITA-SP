@@ -12,7 +12,7 @@
 
 ## Latest development preview: v0.6.0 | Precision & Flow
 
-![Grid 2.0 with detailed note events and single-tick timing](docs/preview-v060/dense.png)
+![Grid 2.0 showing a selected note nudged one tick late](docs/preview-v060/fine-single-tick.png)
 
 - Full-screen Grid 2.0 with eight visible lanes, detailed note events and independent 1×–8× zoom.
 - Coarse timing edits and single-tick fine timing with a signed offset ruler.
